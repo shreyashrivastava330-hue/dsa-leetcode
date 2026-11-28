@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0008-string-to-integer-atoi) |
+| [0020-valid-parentheses](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0125-valid-palindrome) |
 ## Memoization
 |  |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0234-palindrome-linked-list) |
 ## Quicksort
 |  |
@@ -215,4 +217,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0986-interval-list-intersections](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0986-interval-list-intersections) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
