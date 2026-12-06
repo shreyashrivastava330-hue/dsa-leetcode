@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0008-string-to-integer-atoi) |
 | [0020-valid-parentheses](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0125-valid-palindrome) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Memoization
 |  |
 | ------- |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0234-palindrome-linked-list) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Quicksort
 |  |
 | ------- |
