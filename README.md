@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0136-single-number](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0137-single-number-ii) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0209-minimum-size-subarray-sum) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0070-climbing-stairs) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0268-missing-number) |
@@ -210,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0020-valid-parentheses) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0234-palindrome-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
