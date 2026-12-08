@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0155-min-stack) |
 | [0303-range-sum-query-immutable](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0303-range-sum-query-immutable) |
 ## Sliding Window
 |  |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0020-valid-parentheses) |
+| [0155-min-stack](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0234-palindrome-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Quicksort
