@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0057-insert-interval) |
 | [0073-set-matrix-zeroes](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0084-largest-rectangle-in-histogram](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0136-single-number](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0137-single-number-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0020-valid-parentheses) |
+| [0084-largest-rectangle-in-histogram](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0234-palindrome-linked-list) |
@@ -237,6 +239,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0503-next-greater-element-ii](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0739-daily-temperatures) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
