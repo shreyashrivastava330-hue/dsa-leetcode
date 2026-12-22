@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0875-koko-eating-bananas) |
 | [0986-interval-list-intersections](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0986-interval-list-intersections) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1929-concatenation-of-array](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -246,4 +247,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
