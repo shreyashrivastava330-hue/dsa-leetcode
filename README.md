@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0326-power-of-three) |
+| [0412-fizz-buzz](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0008-string-to-integer-atoi) |
 | [0020-valid-parentheses](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0125-valid-palindrome) |
+| [0412-fizz-buzz](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0412-fizz-buzz) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 ## Memoization
@@ -252,5 +254,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/shreyashrivastava330-hue/dsa-leetcode/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
